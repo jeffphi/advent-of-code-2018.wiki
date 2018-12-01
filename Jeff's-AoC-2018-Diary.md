@@ -1,6 +1,3 @@
-# Jeff's AoC 2018 Diary
-***
-
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. I should probalby move this to markdown! 
 
 ## Day 1
