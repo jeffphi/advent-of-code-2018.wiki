@@ -1,4 +1,4 @@
-I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. I should probalby move this to markdown! 
+I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
 ## Day 1
 Easy enough, really just about making sure I can write and run C++ and read data from a file.
