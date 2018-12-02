@@ -1,9 +1,9 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
 ## Day 2
-For part 1, I was somewhat inundated by the various ways C++ allows me to iterate over a STL collection (in this case, a map): basic iterator, C++11 [range-based for loop](https://en.cppreference.com/w/cpp/language/range-for), for_each w/ lambda. I went with the second option, but will explore the for_each later, I think.
+**Part 1:** I was somewhat inundated by the various ways C++ allows me to iterate over a STL collection (in this case, a map): basic iterator, C++11 [range-based for loop](https://en.cppreference.com/w/cpp/language/range-for), for_each w/ lambda. I went with the second option, but will explore the for_each later, I think.
 
-For part 2, I feel kind of dirty for my O(n<sup>2</sup>) solution, though performance isn't technically a requirement/problem with this project 😅 Also, I was lazy with the final solution. Rather than programmatically determining the single character discrepancy, I just printed them out and visually inspected the two strings to get the final answer. I think my laziness and lack of efficiency & elegance is making Donna nuts!
+**Part 2:** I feel kind of dirty for my O(n<sup>2</sup>) solution, though performance isn't technically a requirement/problem with this project 😅 Also, I was lazy with the final solution. Rather than programmatically determining the single character discrepancy, I just printed them out and visually inspected the two strings to get the final answer. I think my laziness and lack of efficiency & elegance is making Donna nuts!
 
 ## Day 1
 Easy enough, really just about making sure I can write and run C++ and read data from a file.
