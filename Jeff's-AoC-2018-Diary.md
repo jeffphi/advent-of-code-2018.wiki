@@ -1,5 +1,20 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## Day 3
+**Part 1:** Got some structure input data this time - time to parse it, parse it good.
+```
+#1 @ 555,891: 18x12
+#2 @ 941,233: 16x14
+#3 @ 652,488: 16x25
+...
+#1307 @ 771,864: 13x15
+#1308 @ 840,963: 14x18
+#1309 @ 116,813: 26x21
+```
+However! C++ doesn't seem to have a built-in tokenizer! I briefly thought of [std::string::substr](http://www.cplusplus.com/reference/string/string/substr/) hacking, but went instead with [Boost's tokenizer](https://theboostcpplibraries.com/boost.tokenizer).
+
+**Part 2:** Ended up being pretty straight forward: fill in the cloth by accumulating claims and then walk over the claims again looking for the one that had no overlap.
+
 ## Day 2
 **Part 1:** I was somewhat inundated by the various ways C++ allows me to iterate over a STL collection (in this case, a map): basic iterator, C++11 [range-based for loop](https://en.cppreference.com/w/cpp/language/range-for), for_each w/ lambda. I went with the second option, but will explore the for_each later, I think.
 
