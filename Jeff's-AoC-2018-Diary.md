@@ -1,5 +1,10 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## Day 4
+**Part 1:** To begin, I slightly pre-processed my input data by sorting it in Google sheets 😈 Moving on to the main problem, I was excited to use collections of collections! Give me a ```map<int, map<int, int> >``` (it can be maps all the way down) and I can solve anything, yo.
+
+**Part 2:** Minor reuse of Part 1.
+
 ## Day 3
 **Part 1:** Got some structure input data this time - time to parse it, parse it good.
 ```
