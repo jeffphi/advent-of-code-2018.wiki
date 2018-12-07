@@ -1,6 +1,83 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
 ## Day 5
+**Part 1:** This required a bit more design up front. I thought I had it figured out, simply defining a bounding box so that I could avoid calculating the infinite areas. However, I later realized I would need some sort of explicit way to identify and exclude the coordinates with unbounded areas. I suspect there's an elegant computational geometry solution, but it didn't come to me. Instead, I created a huge area, and then looked for an inflection point in the resulting data (the top of the lower half must then be my answer):
+
+```
+4330810
+3594621
+3574846
+2823926
+180578
+135063
+123960
+123891
+116312
+97930
+91485
+85175
+79361
+69599
+69436
+69040
+66911
+62650
+52712
+45877
+42751
+34478
+20996
+15573
+<inflection point>
+3223 <-- There it is!
+3057
+2924
+2870
+2789
+2679
+2626
+2590
+2518
+2332
+2006
+1958
+1929
+1785
+1785
+1766
+1598
+1568
+1548
+1500
+1459
+1442
+1176
+1080
+1027
+794
+```
+
+***Random C++ observations*** 
+
+This tripped me up!
+```
+int column, row, index = 0; // BAD!
+
+int column = 0, row = 0, index = 0; // OK
+```
+***Random vim observations***
+
+Convenient command to open vim at a particular line (like where you left off a semicolon)
+
+```vim +66 part-2.cpp```
+
+Easily search & replace in a file
+
+```%s/foo/bar/g```
+
+**Part 2:** Straightforward.
+
+## Day 5
 **Part 1:** I was a little stumped at first on how to best approach this. Eventually, I came up with my stack + string scanning approach, which seemed OK if not space optimal. I was also pleased with the approach I used to check for "opposite polarity units".
 
 **Part 2:** I was surprised to see that C++ made it relatively easy to [remove](http://www.cplusplus.com/reference/algorithm/remove/) items from a thing! I briefly paused when pulling in something from the [algorithm](http://www.cplusplus.com/reference/algorithm/) namespace - is that cheating? I decided "no", because it's a legit part of the language - yay!
