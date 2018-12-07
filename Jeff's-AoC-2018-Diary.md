@@ -1,6 +1,6 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
-## Day 5
+## [Day 6](https://adventofcode.com/2018/day/6)
 **Part 1:** This required a bit more design up front. I thought I had it figured out, simply defining a bounding box so that I could avoid calculating the infinite areas. However, I later realized I would need some sort of explicit way to identify and exclude the coordinates with unbounded areas. I suspect there's an elegant computational geometry solution, but it didn't come to me. Instead, I created a huge area, and then looked for an inflection point in the resulting data (the top of the lower half must then be my answer):
 
 ```
@@ -67,29 +67,29 @@ int column = 0, row = 0, index = 0; // OK
 ```
 ***Random vim observations***
 
-Convenient command to open vim at a particular line (like where you left off a semicolon)
+Convenient command to open vim at a particular line (like if you left off a semicolon and the compiler yells at you):
 
 ```vim +66 part-2.cpp```
 
-Easily search & replace in a file
+Easily search & replace in a file:
 
 ```%s/foo/bar/g```
 
 **Part 2:** Straightforward.
 
-## Day 5
+## [Day 5](https://adventofcode.com/2018/day/5)
 **Part 1:** I was a little stumped at first on how to best approach this. Eventually, I came up with my stack + string scanning approach, which seemed OK if not space optimal. I was also pleased with the approach I used to check for "opposite polarity units".
 
 **Part 2:** I was surprised to see that C++ made it relatively easy to [remove](http://www.cplusplus.com/reference/algorithm/remove/) items from a thing! I briefly paused when pulling in something from the [algorithm](http://www.cplusplus.com/reference/algorithm/) namespace - is that cheating? I decided "no", because it's a legit part of the language - yay!
 
-## Day 4
+## [Day 4](https://adventofcode.com/2018/day/4)
 **Part 1:** To begin, I slightly pre-processed my input data by sorting it in Google sheets 😈 Moving on to the main problem, I was excited to use collections of collections! Give me a ```map<int, map<int, int> >``` (it can be maps all the way down) and I can solve anything, yo.
 
 I was strongly tempted to use a bunch of global variables on this one, but Donna grimaced heavily at me. So, I passed in a bunch of parameters to a function instead. On a related note, why does C++ still require forward declaration?! Rather than carve out some function prototypes, I simply ordered the functions as needed in my source file. It's terrible, but I'm a super lazy developer!
 
 **Part 2:** Minor reuse of Part 1.
 
-## Day 3
+## [Day 3](https://adventofcode.com/2018/day/3)
 **Part 1:** Got some structure input data this time - time to parse it, parse it good.
 ```
 #1 @ 555,891: 18x12
@@ -102,14 +102,14 @@ I was strongly tempted to use a bunch of global variables on this one, but Donna
 ```
 However! C++ doesn't seem to have a built-in tokenizer! I briefly thought of [std::string::substr](http://www.cplusplus.com/reference/string/string/substr/) hacking, but went instead with [Boost's tokenizer](https://theboostcpplibraries.com/boost.tokenizer).
 
-**Part 2:** Ended up being pretty straight forward: fill in the cloth by accumulating claims and then walk over the claims again looking for the one that had no overlap.
+**Part 2:** Ended up being pretty straightforward: fill in the cloth by accumulating claims and then walk over the claims again looking for the one that had no overlap.
 
-## Day 2
+## [Day 2](https://adventofcode.com/2018/day/2)
 **Part 1:** I was somewhat inundated by the various ways C++ allows me to iterate over a STL collection (in this case, a map): basic iterator, C++11 [range-based for loop](https://en.cppreference.com/w/cpp/language/range-for), for_each w/ lambda. I went with the second option, but will explore the for_each later, I think.
 
 **Part 2:** I feel kind of dirty for my O(n<sup>2</sup>) solution, though performance isn't technically a requirement/problem with this project 😅 Also, I was lazy with the final solution. Rather than programmatically determining the single character discrepancy, I just printed them out and visually inspected the two strings to get the final answer. I think my laziness and lack of efficiency & elegance is making Donna nuts!
 
-## Day 1
+## [Day 1](https://adventofcode.com/2018/day/1)
 Easy enough, really just about making sure I can write and run C++ and read data from a file.
 
 For part 2, I simply wanted to use a hashtable. The STL map seems like the obvious choice, though seems klunky in practice. I'll assume that's because it's C++ :P 
