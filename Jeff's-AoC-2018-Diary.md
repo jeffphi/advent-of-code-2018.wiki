@@ -83,7 +83,7 @@ Easily search & replace in a file:
 **[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-05/part-2.cpp):** I was surprised to see that C++ made it relatively easy to [remove](http://www.cplusplus.com/reference/algorithm/remove/) items from a thing! I briefly paused when pulling in something from the [algorithm](http://www.cplusplus.com/reference/algorithm/) namespace - is that cheating? I decided "no", because it's a legit part of the language - yay!
 
 ## [Day 4](https://adventofcode.com/2018/day/4)
-**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-04/part-1.cpp):** To begin, I slightly pre-processed my input data by sorting it in Google sheets 😈 Moving on to the main problem, I was excited to use collections of collections! Give me a ```map<int, map<int, int> >``` (it can be maps all the way down) and I can solve anything, yo.
+**Part 1:** To begin, I slightly pre-processed my input data by sorting it in Google sheets 😈 Moving on to the main problem, I was excited to use collections of collections! Give me a ```map<int, map<int, int> >``` (it can be maps all the way down) and I can solve anything, yo.
 
 I was strongly tempted to use a bunch of global variables on this one, but Donna grimaced heavily at me. So, I passed in a bunch of parameters to a function instead. On a related note, why does C++ still require forward declaration?! Rather than carve out some function prototypes, I simply ordered the functions as needed in my source file. It's terrible, but I'm a super lazy developer!
 
