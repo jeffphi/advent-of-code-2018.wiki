@@ -1,5 +1,14 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## [Day 7](https://adventofcode.com/2018/day/7)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-07/part-1.cpp):** Again, this problem required some design time. Key points for me were:
+1. Leveraging STL sorted collections
+1. Making sure I'm properly passing stuff by reference
+
+**[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-07/part-2.cpp):** I came up with an approach pretty quickly, but hit a wrinkle during implementation. For some reason (thatI've still not resolved), my map gets corrupted when I'm about to process the final item. I went so far as to use the debugger (lldb, not gdb - more on this later) without much progress. In the end, I made a visualization to help me observe the execution. Based on the state of the program when it crashed, I was a able to extrapolate and get the right answer 😈 
+
+![](https://github.com/jeffphi/advent-of-code-2018/blob/master/media/day-07-part-2.gif)
+
 ## [Day 6](https://adventofcode.com/2018/day/6)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-06/part-1.cpp):** This required a bit more design up front. I thought I had it figured out, simply defining a bounding box so that I could avoid calculating the infinite areas. However, I later realized I would need some sort of explicit way to identify and exclude the coordinates with unbounded areas. I suspect there's an elegant computational geometry solution, but it didn't come to me. Instead, I created a huge area, and then looked for an inflection point in the resulting data (the top of the lower half must then be my answer):
 
