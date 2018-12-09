@@ -1,5 +1,14 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## [Day 8](https://adventofcode.com/2018/day/8)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-08/part-1.cpp):** Straightforward.
+
+**[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-08/part-2.cpp):** So, I thought it would be straightforward, but I was getting an unexpected segmentation fault. Eventually, I realized that my recursive approach was probalby overflowing the stack (thanks for the cryptic seg fault message, C++ 😛). Turns out on linux/mac you can see (and adjust) your stack size using the handy [ulimit](https://ss64.com/bash/ulimit.html) command! My stack was just a paltry 8MB:
+
+![](https://github.com/jeffphi/advent-of-code-2018/blob/master/media/ulimit-1.png)
+
+So, I naturally bumped it up to the maximum of 65MB and was able to run my program 😈: ```ulimit -S -s 65532```
+
 ## [Day 7](https://adventofcode.com/2018/day/7)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-07/part-1.cpp):** Again, this problem required some design time. Key points for me were:
 1. Leveraging STL sorted collections
