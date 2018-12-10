@@ -1,5 +1,17 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## [Day 9](https://adventofcode.com/2018/day/9)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-09/part-1.cpp):** Yikes, I'm stuck! I'm just using an STL vector, which (inefficiently) does what I need. However! When I run against the sample input, my results are all slightly off. I need a code review...
+
+```
+10 players, 1618 marbles. Expect 8317,   got 8315
+13 players, 7999 marbles. Expect 146373, got 146343
+17 players, 1104 marbles. Expect 2764,   got 2779
+21 players, 6111 marbles. Expect 54718,  got 54717
+30 players, 5807 marbles. Expect 37305,  got 37304
+My input: 416 players; last marble is worth 71617 points. Hi-score: 420166
+```
+
 ## [Day 8](https://adventofcode.com/2018/day/8)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-08/part-1.cpp):** Straightforward.
 
