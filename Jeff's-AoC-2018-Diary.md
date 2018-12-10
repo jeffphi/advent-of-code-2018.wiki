@@ -9,7 +9,7 @@ I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018
 17 players, 1104 marbles. Expect 2764,   got 2779
 21 players, 6111 marbles. Expect 54718,  got 54717
 30 players, 5807 marbles. Expect 37305,  got 37304
-My input: 416 players; last marble is worth 71617 points. Hi-score: 420166
+My input: 416 players; last marble is worth 71617 points. Hi-score: 420166 <-- incorrect!
 ```
 
 ## [Day 8](https://adventofcode.com/2018/day/8)
