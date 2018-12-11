@@ -1,7 +1,7 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
 ## [Day 9](https://adventofcode.com/2018/day/9)
-**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-09/part-1.cpp):** **Update**: Turns out my wrapping / modulo code was wrong! The fine folks hanging out on the [Advent of Code subreddit](https://www.reddit.com/r/adventofcode/) pointed out the error of may ways [(discussion link)](https://www.reddit.com/r/adventofcode/comments/a4xwcz/day_9_part_1_slightly_off/) 😅 
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-09/part-1.cpp):** **Update**: Turns out my wrapping / modulo code was wrong! The fine folks hanging out on the [Advent of Code subreddit](https://www.reddit.com/r/adventofcode/) pointed out the error of my ways [(discussion link)](https://www.reddit.com/r/adventofcode/comments/a4xwcz/day_9_part_1_slightly_off/) 😅 
 
 ***
 
