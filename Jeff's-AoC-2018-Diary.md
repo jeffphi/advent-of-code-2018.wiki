@@ -15,6 +15,7 @@ Yikes, I'm stuck! I'm just using an STL vector, which (inefficiently) does what 
 30 players, 5807 marbles. Expect 37305,  got 37304
 My input: 416 players; last marble is worth 71617 points. Hi-score: 420166 <-- incorrect!
 ```
+**[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-09/part-2.cpp):** Of course, my use of the O(n) vector from part one didn't work for the large input of Part 2. However, my quick and dirty doubly linked list does the trick.
 
 ## [Day 8](https://adventofcode.com/2018/day/8)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-08/part-1.cpp):** Straightforward.
