@@ -7,7 +7,7 @@ _**Bonus trivia**_: _I happen to know [Pavel Curtis](https://en.wikipedia.org/wi
 
 ![](https://github.com/jeffphi/advent-of-code-2018/blob/master/media/day-10-part-1.gif)
 
-So, I dumped the data around there until I zeroes in on the exact time and then plotted it in Google Sheets to read the (flipped) answer.
+So, I dumped the data around that point in time until I zeroed in on the exact moment and then plotted it in Google Sheets to read the (flipped) answer.
 
 ![](https://github.com/jeffphi/advent-of-code-2018/blob/master/media/day-10-spreadsheet.png)
 
