@@ -1,5 +1,18 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## [Day 10](https://adventofcode.com/2018/day/10)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-10/part-1.cpp):** Man, I struggled on this one a bit since I was limiting myself entirely to the console. I ended up using ncurses to animate my stars (I've actually been looking for an excuse to play around with ncurses!). The resolution was pretty poor, but I could see where the stars were eventually coming together.  
+
+_**Bonus trivia**_: _I happen to know [Pavel Curtis](https://en.wikipedia.org/wiki/Pavel_Curtis), the guy who wrote the original [pcurses](https://invisible-island.net/ncurses/license-mail/original-ncurses.faq.html). Go and buy some of his [puzzles](http://www.pavelspuzzles.com/)!_
+
+![](https://github.com/jeffphi/advent-of-code-2018/blob/master/media/day-10-part-1.gif)
+
+So, I dumped the data around there until I zeroes in on the exact time and then plotted it in Google Sheets to read the (flipped) answer.
+
+![](https://github.com/jeffphi/advent-of-code-2018/blob/master/media/day-10-spreadsheet.png)
+
+**Part 2**: Already had the answer from doing Part 1 (I was keeping track of the time).
+
 ## [Day 9](https://adventofcode.com/2018/day/9)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-09/part-1.cpp):** **Update**: Turns out my wrapping / modulo code was wrong! The fine folks hanging out on the [Advent of Code subreddit](https://www.reddit.com/r/adventofcode/) pointed out the error of my ways [(discussion link)](https://www.reddit.com/r/adventofcode/comments/a4xwcz/day_9_part_1_slightly_off/) 😅 
 
