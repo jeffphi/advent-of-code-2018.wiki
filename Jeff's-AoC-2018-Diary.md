@@ -1,7 +1,7 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
 ## [Day 10](https://adventofcode.com/2018/day/10)
-**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-10/part-1.cpp):** Man, I struggled on this one a bit since I was limiting myself entirely to the console. I ended up using ncurses to animate my stars (I've actually been looking for an excuse to play around with ncurses!). The resolution was pretty poor, but I could see where the stars were eventually coming together.  
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-10/part-1.cpp):** Man, I struggled on this one a bit since I was limiting myself entirely to the console. I ended up using [ncurses](https://en.wikipedia.org/wiki/Ncurses) to animate my stars (I've actually been looking for an excuse to play around with ncurses!). The resolution was pretty poor, but I could see where the stars were eventually coming together.  
 
 _**Bonus trivia**_: _I happen to know [Pavel Curtis](https://en.wikipedia.org/wiki/Pavel_Curtis), the guy who wrote the original [pcurses](https://invisible-island.net/ncurses/license-mail/original-ncurses.faq.html). Go and buy some of his [puzzles](http://www.pavelspuzzles.com/)!_
 
