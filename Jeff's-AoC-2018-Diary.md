@@ -1,5 +1,12 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## [Day 12](https://adventofcode.com/2018/day/12)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-12/part-1.cpp):** Ah, the good ol' [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). Pretty straightforward. One potentially tricky part would be to properly handle the edge cases where plants approach the end of the buffer. However, since I knew the number of generations, I simply added sufficient buffer to ensure I could reference a couple of legit locations before or after the cell in question.
+
+_**Bonus trivia**_: _I happen to own a copy of the Scientific American magazine where Conway's Game of Life first appeared. From the Wikipedia: The game made its first public appearance in the October 1970 issue of Scientific American, in [Martin Gardner](https://en.wikipedia.org/wiki/Martin_Gardner)'s "[Mathematical Games](https://en.wikipedia.org/wiki/Mathematical_Games_(column))" column._
+
+**[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-12/part-2.cpp):** Yes, it would take a long time to actually run though all 50 billion generations 😄 Luckily, the pattern became fixed pretty soon. The mildly tricky part was that it kept progressing to the right. However, this just represented a fixed increase per generation, so simple extrapolation did the trick. Also, I was happy that the Mac calculator app was designed to work with numbers in excess of 26 trillion 😅
+
 ## [Day 11](https://adventofcode.com/2018/day/11)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-11/part-1.cpp):** Straightforward.
 
