@@ -1,5 +1,10 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## [Day 11](https://adventofcode.com/2018/day/11)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-11/part-1.cpp):** Straightforward.
+
+**[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-11/part-1.cpp):** Relatively straightforward, but required a fair amount of fiddling since I was a little too fast & loose with my coding 😜
+
 ## [Day 10](https://adventofcode.com/2018/day/10)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-10/part-1.cpp):** Man, I struggled on this one a bit since I was limiting myself entirely to the console. I ended up using [ncurses](https://en.wikipedia.org/wiki/Ncurses) to animate my stars (I've actually been looking for an excuse to play around with ncurses!). The resolution was pretty poor, but I could see where the stars were eventually coming together.  
 
