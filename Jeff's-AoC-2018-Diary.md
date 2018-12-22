@@ -1,5 +1,12 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## [Day 13](https://adventofcode.com/2018/day/13)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-13/part-1.cpp):** Conceptually, not a difficult problem. In practice, I found it to be fairly fiddly, though printing out the state was a good way to confirm that things were on the right track (or not). In fact, if I have the time (which I won't) it'd be fun to go back and properly animate the mine carts! 
+
+One particular snag I hit was the awkwardness in C++ to pass 2D arrays around. I initially wanted to used a ```cart[rows][cols]``` but switched to a ```vector< vector<cart> >```. I also found it tricky consistently making sure I was dealing with a reference to my data vs. a copy 😜
+
+**[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-13/part-2.cpp):** Not too bad, just hacked together a way to keep track of a cart's location and how many were still alive.
+
 ## [Day 12](https://adventofcode.com/2018/day/12)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-12/part-1.cpp):** Ah, the good ol' [Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). Pretty straightforward. One potentially tricky part would be to properly handle the edge cases where plants approach the end of the buffer. However, since I knew the number of generations, I simply added sufficient buffer to ensure I could reference a couple of legit locations before or after the cell in question.
 
