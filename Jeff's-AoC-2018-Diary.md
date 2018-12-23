@@ -1,5 +1,12 @@
 I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
 
+## [Day 14](https://adventofcode.com/2018/day/14)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-14/part-1.cpp):** Straightforward.
+
+**[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-14/part-2.cpp):** Straightforward.
+
+_**Bonus trivia**_: _December 14<sup>th</sup> is my birthday!_
+
 ## [Day 13](https://adventofcode.com/2018/day/13)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-13/part-1.cpp):** Conceptually, not a difficult problem. In practice, I found it to be fairly fiddly, though printing out the state was a good way to confirm that things were on the right track (or not). In fact, if I have the time (which I won't) it'd be fun to go back and properly animate the mine carts! 
 
