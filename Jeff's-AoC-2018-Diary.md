@@ -1,4 +1,15 @@
-I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probalby move this to markdown!~~ _Done!_
+I'll just use this to keep notes on my experiences/thoughts while doing AoC 2018. ~~I should probably move this to markdown!~~ _Done!_
+
+## [Day 15](https://adventofcode.com/2018/day/15)
+**[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-15/part-1.cpp):** Wow, this was a bit of a beast for Day 15! Another simulation, though this time there was also the added complexity of finding shortest paths. I initially jumped straight into a depth-first search implementation, which took a while to get correct (thanks to [Cyn](http://www.cynthiawessling.com/) for discussing it with me - I appreciate the input of a good PM!). However, the downside to the DFS is that it's O(4<sup>n</sup>), meaning I could run the samples in a few minutes, but the full problem was going to take a while (a few days if not more).
+
+After realizing this, I switched to a breadth-first approach. I was able to pretty quickly refactor (and simplify) my code. However, when I ran the samples, I was a little bit off! Turns out, I wasn't following the combat rules exactly as specified. It pays to read the requirements carefully, kids. Anyway, after fixing that, I was finally able to get the right answer. Also, here's a quick animation of my final solution in action:
+
+![](https://github.com/jeffphi/advent-of-code-2018/blob/master/media/day-15-part-1.gif)
+
+**[Part 2](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-15/part-2.cpp):** I figured this part would be pretty straightforward after getting past Part 1. However! When running the five sample inputs, the first two were correct, but for the third and fourth my number of rounds were both under by one. Further, on the fifth example, my number of rounds was over by one! I ran my full puzzle input through and submitted the result: too high. I tried resubmitting with the umber of rounds reduced by one: too low! 
+
+Ugh, I'm tired of this puzzle, moving on for now.
 
 ## [Day 14](https://adventofcode.com/2018/day/14)
 **[Part 1](https://github.com/jeffphi/advent-of-code-2018/blob/master/jeff/day-14/part-1.cpp):** Straightforward.
